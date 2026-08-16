@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: premnagar-ganesh-vargani
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: ADMIN_NAME
+        value: Mandal Admin
+      - key: ADMIN_PIN
+        generateValue: true
+      - key: PAYMENT_WEBHOOK_SECRET
+        generateValue: true
+    disk:
+      name: mandal-data
+      mountPath: /app/data
+      sizeGB: 1

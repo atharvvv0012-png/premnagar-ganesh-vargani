@@ -1,0 +1,12 @@
+{
+  "name": "premnagar-ganesh-vargani-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premnagar Ganesh Utsav Mandal Vargani management app",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
